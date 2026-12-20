@@ -1,0 +1,97 @@
+USE car_rental_db;
+
+INSERT INTO offices (office_name, city, address, phone) VALUES
+('Alexandria Downtown Office', 'Alexandria', '15 Saad Zaghloul St, Raml', '034801122'),
+('Borg El Arab Airport Office', 'Alexandria', 'Borg El Arab Airport Terminal', '034502233'),
+('Smouha Branch Office', 'Alexandria', '10 Victor Emanuel Sq, Smouha', '034251144'),
+('Miami & Sidi Bishr Office', 'Alexandria', '88 Khaled Ibn El Walid St, Miami', '035509988'),
+('Cairo Zamalek Office', 'Cairo', '22 Brazil St, Zamalek', '0227354411'),
+('Maadi Corniche Office', 'Cairo', '45 Misr Helwan Rd, Maadi', '0225246677'),
+('Nasr City Office', 'Cairo', '19 Abbas El Akkad St, Nasr City', '0222708899'),
+('Cairo International Airport Office', 'Cairo', 'Terminal 2 Arrival Hall, Cairo Airport', '0222651100'),
+('Giza Dokki Office', 'Giza', '34 Tahrir St, Dokki', '0233375522'),
+('Sheikh Zayed Office', 'Giza', '12 Central Axis, Sheikh Zayed', '0238504499');
+
+INSERT INTO cars (plate_id, model, year, color, category, daily_rate, status, office_id) VALUES
+('ABC-1234', 'Toyota Corolla', 2024, 'White', 'Sedan', 950.00, 'Active', 1),
+('DEF-5678', 'Hyundai Tucson', 2023, 'Black', 'SUV', 1400.00, 'Rented', 1),
+('GHI-9012', 'Kia Cerato', 2022, 'Silver', 'Sedan', 850.00, 'Out of Service', 2),
+('JKL-3456', 'Nissan Qashqai', 2024, 'Blue', 'SUV', 1350.00, 'Active', 5),
+('MNO-7890', 'Hyundai Elantra', 2025, 'Gray', 'Sedan', 1050.00, 'Active', 1),
+('PQR-1122', 'Kia Sportage', 2024, 'Red', 'SUV', 1500.00, 'Rented', 3),
+('STU-3344', 'Toyota Yaris', 2023, 'White', 'Hatchback', 750.00, 'Active', 2),
+('VWX-5566', 'MG ZS', 2024, 'Silver', 'SUV', 1150.00, 'Active', 4),
+('YZA-7788', 'Renault Logan', 2022, 'Blue', 'Sedan', 700.00, 'Out of Service', 6),
+('BCD-9900', 'Chevrolet Captiva', 2023, 'Black', 'SUV', 1300.00, 'Active', 5),
+('EFG-2468', 'Nissan Sunny', 2024, 'White', 'Sedan', 680.00, 'Active', 7),
+('HIJ-1357', 'Peugeot 3008', 2024, 'Gray', 'SUV', 1650.00, 'Rented', 8),
+('KLM-8642', 'Skoda Octavia', 2023, 'Black', 'Sedan', 1250.00, 'Active', 9),
+('NOP-9753', 'Volkswagen Tiguan', 2024, 'White', 'SUV', 1800.00, 'Active', 10),
+('QRS-4815', 'Suzuki Swift', 2023, 'Red', 'Hatchback', 720.00, 'Active', 3),
+('TUV-1623', 'Mitsubishi Eclipse Cross', 2024, 'Silver', 'SUV', 1450.00, 'Out of Service', 4),
+('WXY-4281', 'Toyota Camry', 2025, 'Black', 'Sedan', 1550.00, 'Active', 6),
+('ZAB-6930', 'Hyundai Accent RB', 2023, 'Blue', 'Sedan', 730.00, 'Active', 7),
+('CDE-8520', 'Jeep Renegade', 2023, 'Green', 'SUV', 1420.00, 'Rented', 9),
+('FGH-7410', 'Honda Civic', 2024, 'White', 'Sedan', 1380.00, 'Active', 10);
+
+INSERT INTO customers (full_name, email, password_hash, phone, license_number, address) VALUES
+('Omnia Bahnasy', 'omnia@example.com', 'hash_omnia_01', '01080569760', 'LIC-100001', 'Raml Thani, Alexandria'),
+('Layla Adel', 'layla@example.com', 'hash_layla_02', '01122334455', 'LIC-100002', 'Smouha, Alexandria'),
+('Karim Hassan', 'karim@example.com', 'hash_karim_03', '01299887766', 'LIC-100003', 'Zamalek, Cairo'),
+('Youssef Tarek', 'youssef@example.com', 'hash_youssef_04', '01555667788', 'LIC-100004', 'Stanley, Alexandria'),
+('Nourhan Samir', 'nourhan@example.com', 'hash_nourhan_05', '01011223344', 'LIC-100005', 'Maadi, Cairo'),
+('Mostafa Mahmoud', 'mostafa@example.com', 'hash_mostafa_06', '01233445566', 'LIC-100006', 'Nasr City, Cairo'),
+('Salma Sherif', 'salma@example.com', 'hash_salma_07', '01144556677', 'LIC-100007', 'Miami, Alexandria'),
+('Omar Khaled', 'omar@example.com', 'hash_omar_08', '01066778899', 'LIC-100008', 'Dokki, Giza'),
+('Mariam Ashraf', 'mariam@example.com', 'hash_mariam_09', '01277889900', 'LIC-100009', 'Sheikh Zayed, Giza'),
+('Ahmed Hany', 'ahmed.hany@example.com', 'hash_ahmed_10', '01511002233', 'LIC-100010', 'Sidi Bishr, Alexandria'),
+('Farida Wael', 'farida@example.com', 'hash_farida_11', '01022003344', 'LIC-100011', 'Heliopolis, Cairo'),
+('Ziad Hossam', 'ziad@example.com', 'hash_ziad_12', '01133004455', 'LIC-100012', 'Mohandessin, Giza'),
+('Hana Ibrahim', 'hana@example.com', 'hash_hana_13', '01244005566', 'LIC-100013', 'Gleem, Alexandria'),
+('Tamer Nabil', 'tamer@example.com', 'hash_tamer_14', '01555006677', 'LIC-100014', 'New Cairo, Cairo'),
+('Rana Magdy', 'rana@example.com', 'hash_rana_15', '01066007788', 'LIC-100015', 'Sporting, Alexandria');
+
+INSERT INTO reservations (
+    customer_id, car_id, pickup_office_id, return_office_id,
+    start_date, end_date, pickup_date, return_date, reservation_status, total_amount
+) VALUES
+(1, 1, 1, 1, '2026-12-01', '2026-12-03', '2026-12-01 09:00:00', '2026-12-03 10:00:00', 'Returned', 1900.00),
+(2, 2, 1, 2, '2026-12-10', '2026-12-15', '2026-12-10 11:00:00', NULL, 'Picked Up', 7000.00),
+(3, 4, 5, 5, '2026-12-04', '2026-12-06', '2026-12-04 08:30:00', '2026-12-06 08:00:00', 'Returned', 2700.00),
+(4, 5, 1, 3, '2026-12-18', '2026-12-21', NULL, NULL, 'Reserved', 3150.00),
+(5, 6, 3, 3, '2026-12-11', '2026-12-16', '2026-12-11 10:15:00', NULL, 'Picked Up', 7500.00),
+(6, 7, 2, 2, '2026-12-02', '2026-12-05', '2026-12-02 12:00:00', '2026-12-05 11:45:00', 'Returned', 2250.00),
+(7, 8, 4, 1, '2026-12-05', '2026-12-07', '2026-12-05 14:00:00', '2026-12-07 13:30:00', 'Returned', 2300.00),
+(8, 10, 5, 6, '2026-12-20', '2026-12-24', NULL, NULL, 'Reserved', 5200.00),
+(9, 11, 7, 7, '2026-12-06', '2026-12-09', '2026-12-06 09:30:00', '2026-12-09 09:00:00', 'Returned', 2040.00),
+(10, 12, 8, 8, '2026-12-12', '2026-12-17', '2026-12-12 07:45:00', NULL, 'Picked Up', 8250.00),
+(11, 13, 9, 9, '2026-12-07', '2026-12-08', '2026-12-07 16:00:00', '2026-12-08 15:30:00', 'Returned', 1250.00),
+(12, 14, 10, 5, '2026-12-22', '2026-12-25', NULL, NULL, 'Reserved', 5400.00),
+(13, 15, 3, 4, '2026-12-08', '2026-12-10', '2026-12-08 10:00:00', '2026-12-10 10:15:00', 'Returned', 1440.00),
+(14, 17, 6, 6, '2026-12-09', '2026-12-11', '2026-12-09 13:00:00', '2026-12-11 12:30:00', 'Returned', 3100.00),
+(15, 19, 9, 9, '2026-12-13', '2026-12-18', '2026-12-13 08:00:00', NULL, 'Picked Up', 7100.00),
+(1, 20, 10, 1, '2026-12-26', '2026-12-29', NULL, NULL, 'Reserved', 4140.00),
+(2, 18, 7, 7, '2026-12-03', '2026-12-05', NULL, NULL, 'Cancelled', 1460.00),
+(3, 1, 1, 2, '2026-12-14', '2026-12-16', NULL, NULL, 'Reserved', 1900.00);
+
+INSERT INTO payments (reservation_id, payment_date, amount, payment_method, payment_status) VALUES
+(1, '2026-12-01', 1900.00, 'Card', 'Paid'),
+(2, '2026-12-10', 3500.00, 'Online', 'Paid'),
+(2, '2026-12-13', 3500.00, 'Cash', 'Paid'),
+(3, '2026-12-04', 2700.00, 'Card', 'Paid'),
+(4, '2026-12-13', 1500.00, 'Online', 'Paid'),
+(5, '2026-12-11', 4000.00, 'Card', 'Paid'),
+(5, '2026-12-13', 3500.00, 'Online', 'Paid'),
+(6, '2026-12-02', 2250.00, 'Cash', 'Paid'),
+(7, '2026-12-05', 2300.00, 'Card', 'Paid'),
+(8, '2026-12-13', 2000.00, 'Online', 'Paid'),
+(9, '2026-12-06', 2040.00, 'Cash', 'Paid'),
+(10, '2026-12-12', 4250.00, 'Card', 'Paid'),
+(10, '2026-12-13', 4000.00, 'Cash', 'Paid'),
+(11, '2026-12-07', 1250.00, 'Online', 'Paid'),
+(12, '2026-12-13', 1800.00, 'Card', 'Paid'),
+(13, '2026-12-08', 1440.00, 'Cash', 'Paid'),
+(14, '2026-12-09', 3100.00, 'Card', 'Paid'),
+(15, '2026-12-13', 3550.00, 'Online', 'Paid'),
+(16, '2026-12-13', 1000.00, 'Online', 'Paid'),
+(17, '2026-12-03', 1460.00, 'Card', 'Refunded');
